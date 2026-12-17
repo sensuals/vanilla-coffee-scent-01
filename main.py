@@ -7,16 +7,19 @@ fixed, so every run in the no-network sandbox writes the same bytes.
 from pathlib import Path
 
 ENTRY = (
-    "Toasted Vanilla-Coffee Simmer. Dry-toast 18 g coarsely cracked "
-    "dark-roast coffee beans, 5 g cacao nibs and 2 cracked green "
-    "cardamom pods in a pan for 90 seconds, until glossy and fragrant. "
-    "Add 750 ml water, 12 g dark brown sugar, 3 g orange zest strips "
-    "and a pinch of fine salt. Simmer at 70-80 C, never boiling, lid "
-    "ajar, for 20 minutes. Off the heat, stir in 2 tsp vanilla extract "
-    "and rest covered 5 minutes. Room scent only; top up with hot "
-    "water to reuse once. It smells like vanilla cream poured over "
-    "fresh espresso, rounded by cacao and brown sugar, with a clean "
-    "citrus edge."
+    "Vanilla-Coffee Cashmere Melt Discs. Melt 50 g coconut oil and "
+    "20 g cacao butter over hot water. Stir in 15 g coarsely cracked "
+    "dark-roast coffee beans, the seeds and split pod of 1 vanilla "
+    "bean, 5 g crushed toasted hazelnuts and 1 cracked green cardamom "
+    "pod. Hold at 45-50°C for 90 minutes, never boiling, strain "
+    "through cloth, and pour into 4 silicone muffin cups. Chill 1 hour "
+    "until firm; keep sealed and chilled for 2 weeks. To scent a "
+    "15-20 m² room, set 1 disc in a heatproof bowl over a mug of "
+    "just-boiled water, replacing the water hourly; one disc lasts "
+    "3 evenings. Room use only, never on skin. Warm espresso meets "
+    "vanilla cream in equal measure, neither taking over, over "
+    "cacao-hazelnut praline with a faint green cardamom lift: rich, "
+    "calm, never bitter or sugary."
 )
 DESTINATION = Path("/output/entry.txt")
 MAX_CHARS = 800
